@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRAFIQO - Login</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#071b19;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+}
+.box{
+width:90%;
+max-width:400px;
+padding:30px;
+background:#102c28;
+border-radius:18px;
+}
+h1{color:#19d6a0;text-align:center}
+p{text-align:center;color:#b8cbc5}
+input{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:1px solid #31544c;
+border-radius:8px;
+background:#071b19;
+color:white;
+}
+button{
+width:100%;
+padding:14px;
+background:#16c995;
+border:0;
+border-radius:8px;
+font-weight:bold;
+font-size:16px;
+}
+a{color:#19d6a0}
+.center{text-align:center;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>TRAFIQO</h1>
+<p>Welcome Back! Login to your account.</p>
+
+<form onsubmit="event.preventDefault();alert('Authentication will be connected in the next step.');">
+<input type="email" placeholder="Email Address" required>
+<input type="password" placeholder="Password" required>
+<button type="submit">LOGIN</button>
+</form>
+
+<div class="center">
+Don't have an account?
+<a href="signup.html">Sign Up</a>
+</div>
+<div class="center">
+<a href="index.html">Back to Home</a>
+</div>
+</div>
+</body>
+</html>
